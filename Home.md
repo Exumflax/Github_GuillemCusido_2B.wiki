@@ -6,6 +6,4 @@
 [**Argumento**](Argumento)
 
 -**Personajes**
-
-
-    [**Gigante**](Gigante)
+[**Gigante**](Gigante)
